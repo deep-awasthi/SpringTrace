@@ -1,0 +1,7 @@
+io/springtrace/tests/SpringTraceAspectTest$TestConfig.class
+io/springtrace/tests/RingBufferTest.class
+io/springtrace/tests/SpringTraceAspectTest.class
+io/springtrace/tests/SpringTraceAspectTest$TestService$TestData.class
+io/springtrace/tests/SpringTraceAspectTest$TestService.class
+io/springtrace/tests/SpringTraceAspectTest$TestDestination.class
+io/springtrace/tests/MaskingUtilsTest.class

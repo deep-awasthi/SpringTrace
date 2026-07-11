@@ -1,0 +1,8 @@
+io/springtrace/autoconfigure/util/SecurityContextHelper$SpringSecurityExtractor.class
+io/springtrace/autoconfigure/properties/SpringTraceProperties.class
+io/springtrace/autoconfigure/util/SecurityContextHelper.class
+io/springtrace/autoconfigure/util/TracingHelper$OpenTelemetryExtractor.class
+io/springtrace/autoconfigure/util/TracingHelper.class
+io/springtrace/autoconfigure/aspect/SpringTraceAspect.class
+io/springtrace/autoconfigure/aspect/SpringTraceAspect$MethodMetadata.class
+io/springtrace/autoconfigure/SpringTraceAutoConfiguration.class

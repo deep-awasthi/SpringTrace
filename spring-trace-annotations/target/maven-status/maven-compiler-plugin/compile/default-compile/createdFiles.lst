@@ -1,0 +1,3 @@
+io/springtrace/annotations/LogWithPayload.class
+io/springtrace/annotations/LogWithoutPayload.class
+io/springtrace/annotations/LogLevel.class

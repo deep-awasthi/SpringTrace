@@ -1,0 +1,9 @@
+io/springtrace/destinations/impl/DatadogDestination.class
+io/springtrace/destinations/impl/KafkaDestination.class
+io/springtrace/destinations/impl/ELKDestination.class
+io/springtrace/destinations/impl/CustomDestination.class
+io/springtrace/destinations/impl/ConsoleDestination.class
+io/springtrace/destinations/impl/FileDestination.class
+io/springtrace/destinations/impl/RabbitMQDestination.class
+io/springtrace/destinations/impl/SplunkDestination.class
+io/springtrace/destinations/impl/LokiDestination.class

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>io.springtrace</groupId>
+        <artifactId>spring-trace</artifactId>
+        <version>1.0.0</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>spring-trace-starter</artifactId>
+    <name>SpringTrace Starter</name>
+    <description>Spring Boot starter dependency for SpringTrace</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.springtrace</groupId>
+            <artifactId>spring-trace-annotations</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.springtrace</groupId>
+            <artifactId>spring-trace-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.springtrace</groupId>
+            <artifactId>spring-trace-destinations</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.springtrace</groupId>
+            <artifactId>spring-trace-autoconfigure</artifactId>
+        </dependency>
+    </dependencies>
+</project>

@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    io.springtrace: DEBUG
+
+springtrace:
+  enabled: true
+  destination: console
+  async: true
+  pretty-json: true
+  include-request: true
+  include-response: true
+  include-query-params: true
+  include-path-variables: true
+  include-headers: true
+  max-payload-size: 10000
+  thread-pool-size: 4
+  queue-capacity: 50000
+  slow-request-threshold-ms: 500
+  batch-size: 100
+  flush-interval-ms: 1000
+  redact-fields:
+    - password
+    - token
+    - authorization
+    - secret
+    - apiKey
+    - accessToken
+    - refreshToken
+    - creditCard
+    - cvv
+    - otp
+  ignored-paths:
+    - /actuator/**
+    - /health
+    - /swagger-ui/**
+    - /v3/api-docs/**

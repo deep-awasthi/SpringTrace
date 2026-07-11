@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: io.springtrace.tests.SpringTraceAspectTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.271 s -- in io.springtrace.tests.SpringTraceAspectTest
